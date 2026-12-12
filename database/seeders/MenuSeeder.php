@@ -116,7 +116,7 @@ class MenuSeeder extends Seeder
             'kategori' => 'Minuman',
             'harga' => 10000,
             'gambar' => 'esjeruk.jpg',
-            'deskripsi' => 'Perasan jeruk manis segar dengan es batu, cocok untuk menyegarkan tenggorokan setelah menyantap hidangan bersantan.'
+            'deskripsi' => 'Perasan jeruk manis segar dengan es batu, cocok untuk menyegarkan tenggorokan setelah menyantap hidangan bersantann.'
         ]
     ];
 

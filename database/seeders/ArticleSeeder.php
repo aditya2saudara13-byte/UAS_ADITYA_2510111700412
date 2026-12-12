@@ -17,7 +17,7 @@ class ArticleSeeder extends Seeder
                 'title' => 'Rahasia Kelezatan Rendang Autentik di Mangkuto Minang',
                 'author' => 'Tim Dapur',
                 'image' => 'rendang.jpg',
-                'content' => "Rendang bukan sekadar hidangan daging berbumbu, melainkan warisan budaya kuliner Minangkabau yang membutuhkan kesabaran dan ketelitian tinggi dalam proses pembuatannya. Di Mangkuto Minang, kami mempertahankan teknik memasak tradisional dengan api kecil selama berjam-jam.\n\nPenggunaan santan segar dari kelapa pilihan yang dipadukan dengan rempah-rempah asli seperti lengkuas, serai, jahe, kunyit, dan cabai merah giling membuat bumbu meresap sempurna hingga ke serat daging terdalam. Proses karamelisasi alami inilah yang menghasilkan warna cokelat kehitaman yang khas serta aroma rempah yang menggugah selera tanpa bahan pengawet."
+                'content' => "Rendang bukan sekadar hidangan daging berbumbu, melainkan warisan budaya kuliner Minangkabau yang membutuhkan kesabaran dan ketelitian tinggi dalam proses pembuatannya. Di Mangkuto Minang, kami mempertahankan teknik memasak tradisional dengan api kecil selama berjam-jam.\n\nPenggunaan santan segar dari kelapa pilihan yang dipadukan dengan rempah-rempah asli seperti lengkuas, serai, jahe, kunyit, dan cabai merah giling membuat bumbu meresap sempurna hingga ke serat daging terdalam. Proses karamelisasi alami inilah yang menghasilkan warna cokelat kehitaman yang khas serta aroma rempah yang menggugah selera tanpa bahan pengawett."
             ],
             [
                 'title' => 'Mengapa Ayam Pop Jadi Menu Favorit Keluarga?',
