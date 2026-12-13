@@ -14,21 +14,21 @@ class CompanyProfile extends Model
     ];
 
     // Satu baris pada "about" = satu paragraf, satu baris pada "mission" = satu poin.
-    public const DEFAULTS = [
-        'name' => 'Resto Nusantara',
-        'about' => "Resto Nusantara lahir dari kecintaan pada cita rasa Nusantara yang kaya rempah dan penuh cerita di setiap hidangannya.\n"
-            . "Kami menyajikan makanan berat, minuman, camilan, hingga dessert yang diolah dari bahan segar pilihan, untuk menemani makan bersama keluarga, teman, maupun rekan kerja.",
-        'vision' => 'Menjadi restoran pilihan yang dikenal karena cita rasa autentik, pelayanan ramah, dan suasana yang hangat.',
-        'mission' => "Menyajikan hidangan Nusantara dengan bahan segar dan berkualitas.\n"
-            . "Memberikan pelayanan yang ramah dan cepat kepada setiap pelanggan.\n"
-            . 'Menghadirkan menu yang beragam dengan harga yang terjangkau.',
+     public const DEFAULTS = [
+        'name' => 'Mangkuto Minang',
+        'about' => "Mangkuto Minang lahir dari kecintaan pada cita rasa autentik Minangkabau yang kaya rempah dan penuh cerita di setiap hidangan.\n"
+            . "Kami menyajikan beragam lauk khas Padang, gulai rempah, sambal lado, hingga minuman tradisional yang diolah dari bahan segar pilihan untuk menemani santap Anda.",
+        'vision' => 'Menjadi rumah makan Padang pilihan yang dikenal karena cita rasa autentik Minang, pelayanan ramah, dan suasana yang nyaman bagi semua kalangan.',
+        'mission' => "Menyajikan hidangan khas Minangkabau dengan racikan bumbu asli dan bahan berkualitas.\n"
+            . "Memberikan pelayanan yang ramah, sigap, dan cepat kepada setiap pelanggan.\n"
+            . 'Menghadirkan beragam pilihan menu Padang dengan harga yang terjangkau.',
         'address' => 'Jl. Raya Serpong, Tangerang Selatan',
         'phone' => '089525884615',
-        'email' => 'info@restonusantara.test',
+        'email' => 'info@mangkutominang.test',
         'hours' => 'Senin - Minggu, 10.00 - 22.00 WIB',
-        'instagram' => 'restonusantara',
-        'gofood' => 'Resto Nusantara',
-        'grabfood' => 'Resto Nusantara',
+        'instagram' => 'mangkutominang',
+        'gofood' => 'Mangkuto Minang',
+        'grabfood' => 'Mangkuto Minang',
     ];
 
     public static function current(): self

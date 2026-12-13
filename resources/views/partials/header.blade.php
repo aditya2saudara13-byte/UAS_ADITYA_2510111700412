@@ -2,7 +2,7 @@
     <div class="container d-flex flex-column align-items-center">
         <!-- Logo dan Nama Restoran di Tengah -->
         <a class="navbar-brand d-flex flex-column align-items-center mx-0 mb-3" href="{{ url('/') }}">
-            <img src="{{ asset('images/mangkuto.jpg') }}" alt="Logo" width="120" height="80" class="mb-2 rounded object-fit-contain">            <span class="fs-4 fw-bold text-uppercase text-dark tracking-wide">Mangkuto Minanng</span>
+            <img src="{{ asset('images/mangkuto.jpg') }}" alt="Logo" width="120" height="80" class="mb-2 rounded object-fit-contain">            <span class="fs-4 fw-bold text-uppercase text-dark tracking-wide">Mangkuto Minang</span>
         </a>
 
         <button class="navbar-toggler mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
