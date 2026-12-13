@@ -1,0 +1,215 @@
+/* =========================
+   1. FONT
+   ========================= */
+@font-face {
+    font-family: 'Anton';
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/anton-v27-latin-regular.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/poppins-v24-latin-regular.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-display: swap;
+    src: url('fonts/poppins-v24-latin-500.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-display: swap;
+    src: url('fonts/poppins-v24-latin-600.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-display: swap;
+    src: url('fonts/poppins-v24-latin-700.woff2') format('woff2');
+}
+
+/* =========================
+   2. WARNA DAN DASAR
+   ========================= */
+:root {
+    --mm-dark: #2b1712;
+    --mm-red: #b3261e;
+    --mm-gold: #e8a317;
+    --mm-cream: #faf7f2;
+    --mm-text: #1f1a17;
+    --mm-muted: #6b625d;
+    --mm-line: #ece5dc;
+}
+
+body { background: var(--mm-cream); color: var(--mm-text); font-family: 'Poppins', sans-serif; }
+
+/* Semua judul yang pakai font Anton */
+.brand,
+.home h1, .home h2, .home h3, .home .price,
+.about-box h3,
+.contact-head h3, .contact-box h3 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+/* Tulisan kecil di atas judul */
+.kicker { color: var(--mm-red); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+
+/* Kotak putih */
+.item, .about-box, .contact-card, .contact-box { background: #fff; border: 1px solid var(--mm-line); border-radius: 14px; }
+.contact-card, .contact-box { border-radius: 18px; }
+.item, .contact-card { overflow: hidden; }
+
+/* =========================
+   3. NAVBAR DAN FOOTER
+   ========================= */
+.brand { color: inherit; font-size: 1.35rem; text-decoration: none; }
+.brand::before { content: ''; display: inline-block; width: 11px; height: 11px; margin-right: 8px; border-radius: 50%; background: var(--mm-gold); }
+
+.site-nav .nav-link { color: var(--mm-text); font-size: .9rem; border-bottom: 2px solid transparent; padding-inline: 0 !important; }
+.site-nav .nav-link.active { color: var(--mm-text); font-weight: 600; border-bottom-color: var(--mm-red); }
+.site-nav .btn-admin { background: var(--mm-dark); color: #fff; font-size: .85rem; font-weight: 600; }
+.site-nav .btn-admin:hover { background: var(--mm-red); }
+
+.site-footer { background: var(--mm-dark); color: #fff; font-size: .8rem; }
+.site-footer a { color: #fff; text-decoration: none; }
+.site-footer a:hover { color: var(--mm-gold); }
+.site-footer .info { color: #cdbfb8; }
+
+/* =========================
+   4. BERANDA
+   ========================= */
+.home { background: var(--mm-cream); }
+
+/* Hero */
+.hero { position: relative; background: var(--mm-dark); color: #fff; padding: 80px 0 110px; }
+/* GAMBAR GEDE: ganti nama file di sini */
+.hero-photo { position: absolute; inset: 0 0 0 45%; background: url('../images/bghome.jpg') center / cover; }
+.hero-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--mm-dark), transparent 35%); }
+.hero .container { position: relative; }
+.hero-text { max-width: 440px; }
+.hero h1 { font-size: clamp(2.6rem, 5.5vw, 4.2rem); line-height: 1.08; }
+.hero .kicker { color: var(--mm-gold); }
+.hero .btn { font-size: .85rem; font-weight: 600; }
+.btn-mm { background: var(--mm-red); border-color: var(--mm-red); color: #fff; }
+.btn-mm:hover { background: #8f1d17; color: #fff; }
+
+/* 3 kartu keunggulan */
+.features { position: relative; margin-top: -50px; }
+.feature { background: #fff; border-radius: 14px; box-shadow: 0 14px 30px rgba(43, 23, 18, .08); }
+.feature i { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 9px; background: var(--mm-gold); }
+.feature h3 { font-size: 1.35rem; }
+.feature p { color: var(--mm-muted); font-size: .85rem; }
+
+/* Judul bagian */
+.section-title { font-size: 2.7rem; margin: 0; }
+.section-link { color: var(--mm-red); font-size: .85rem; font-weight: 600; text-decoration: none; }
+
+/* Kartu menu dan artikel */
+.item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.item .cat { color: #1f6b45; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.item .title { font-size: 1rem; font-weight: 600; }
+.item .desc { color: var(--mm-muted); font-size: .8rem; }
+.item .price { color: var(--mm-red); font-size: 1.3rem; }
+.item .btn { font-size: .8rem; font-weight: 600; border-radius: 9px; }
+.articles { background: #f3eee6; }
+
+/* =========================
+   5. HALAMAN LAIN (KATALOG, ARTIKEL, DETAIL)
+   ========================= */
+.page h2, .page h4.fw-bold, .page h5.fw-bold { font-family: 'Anton', sans-serif; font-weight: 400 !important; text-transform: uppercase; }
+.page h2 { font-size: 2.4rem; }
+
+.page .card { background: #fff !important; border: 1px solid var(--mm-line) !important; border-radius: 14px; overflow: hidden; }
+.page .card-title { font-weight: 600; }
+.page h5.card-title { font-size: 1rem; }
+.page .card-text { font-size: .85rem; }
+.page .card-footer .fw-bold,
+.page h4.fw-bold:not(.mb-0) { color: var(--mm-red); font-family: 'Anton', sans-serif; font-size: 1.3rem; font-weight: 400 !important; }
+.page .badge.bg-success { background: none !important; color: #1f6b45; padding: 0; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; }
+
+.page .btn { font-size: .8rem; font-weight: 600; border-radius: 9px; }
+.page .btn-dark { background: var(--mm-red); border-color: var(--mm-red); }
+.page .btn-outline-dark:hover { background: var(--mm-dark); border-color: var(--mm-dark); }
+
+.page .list-group-item { gap: 1rem; font-size: .9rem; }
+.page .page-link { color: var(--mm-red); }
+.page .active > .page-link { background: var(--mm-red); border-color: var(--mm-red); color: #fff; }
+
+/* =========================
+   6. TENTANG KAMI
+   ========================= */
+.about-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+.page .about-title { font-size: clamp(2.4rem, 4.5vw, 3.4rem); line-height: 1.1; }
+.about-text, .about-list li { color: #4a423e; font-size: .95rem; line-height: 1.8; }
+.about-box { height: 100%; padding: 2.5rem; }
+.about-box h3 { color: var(--mm-red); margin-bottom: 1rem; }
+.about-list { list-style: none; margin: 0; padding: 0; }
+.about-list li { position: relative; margin-bottom: 1rem; padding-left: 1.6rem; }
+.about-list li::before { content: ''; position: absolute; left: 0; top: .65em; width: 9px; height: 9px; border-radius: 50%; background: var(--mm-gold); }
+
+/* =========================
+   7. KONTAK
+   ========================= */
+.page .contact-title { font-size: clamp(2.8rem, 6vw, 4.2rem); }
+.contact-text { color: var(--mm-muted); font-size: .95rem; line-height: 1.8; }
+
+.contact-head { background: var(--mm-dark); color: #fff; padding: 3rem; }
+.contact-head .kicker { color: var(--mm-gold); }
+.contact-head h3 { font-size: 3rem; margin: .5rem 0 0; }
+
+.contact-list { margin: 0; padding: 1rem 3rem; }
+.contact-list > div { display: flex; gap: 1rem; padding: 1.3rem 0; border-bottom: 1px solid var(--mm-line); font-size: .9rem; }
+.contact-list > div:last-child { border-bottom: 0; }
+.contact-list dt { flex: 0 0 38%; color: var(--mm-muted); font-weight: 400; }
+.contact-list dd { min-width: 0; margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.contact-list a { color: inherit; text-decoration: none; border-bottom: 2px solid var(--mm-gold); }
+
+.contact-box { padding: 2.5rem; }
+.contact-box h3 { font-size: 2rem; }
+.btn-wa { display: inline-block; padding: .85rem 2rem; border-radius: 50px; background: #2d6a3e; color: #fff; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.btn-wa:hover { background: #22512f; color: #fff; }
+
+/* =========================
+   8. TAMPILAN HP DAN TABLET
+   ========================= */
+@media (max-width: 991.98px) {
+    .hero { padding-top: 0; }
+    .hero-photo { position: relative; inset: auto; height: 260px; margin-bottom: 32px; }
+    .hero-photo::after { background: linear-gradient(0deg, var(--mm-dark), transparent 50%); }
+}
+
+@media (max-width: 575.98px) {
+    .contact-head, .contact-box { padding: 1.5rem; }
+    .contact-list { padding: .5rem 1.5rem; }
+    .contact-list > div { flex-direction: column; gap: .2rem; }
+}
+
+/* =========================
+   LOGIN
+   ========================= */
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 12px; }
+.login-card { display: grid; grid-template-columns: 1fr 1fr; width: 100%; max-width: 880px; background: #fff; border: 1px solid var(--mm-line); border-radius: 18px; overflow: hidden; box-shadow: 0 14px 40px rgba(43, 23, 18, .12); }
+.login-side { display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: 2.5rem; color: #fff; background: linear-gradient(rgba(43, 23, 18, .65), rgba(43, 23, 18, .95)), url('../images/bghome.jpg') center / cover; }
+.login-side .brand { align-self: flex-start; }
+.login-side .kicker { color: var(--mm-gold); }
+.login-side h2, .login-form h1 { font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; }
+.login-side h2 { font-size: 2.6rem; line-height: 1.15; margin: 0; }
+.login-form { padding: 2.5rem; }
+.login-form h1 { font-size: 2.4rem; }
+.login-form .form-label { font-size: .85rem; font-weight: 600; }
+.login-form .form-control { border-color: var(--mm-line); border-radius: 9px; padding: .65rem .9rem; font-size: .9rem; }
+.login-form .form-control:focus { border-color: var(--mm-red); box-shadow: 0 0 0 .2rem rgba(179, 38, 30, .15); }
+.login-demo { background: var(--mm-cream); border: 1px dashed var(--mm-gold); border-radius: 9px; padding: .7rem .9rem; font-size: .8rem; }
+
+@media (max-width: 767.98px) {
+    .login-card { grid-template-columns: 1fr; max-width: 420px; }
+    .login-side { padding: 1.5rem; }
+    .login-side h2 { font-size: 1.8rem; }
+    .login-form { padding: 1.5rem; }
+}

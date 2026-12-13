@@ -2,53 +2,55 @@
 @section('title', 'Kontak')
 
 @section('content')
-    <div class="row justify-content-center">
-        <div class="col-md-6">
-            <div class="card shadow-sm border-0">
-                 <div class="card-header bg-white text-center py-4">
-                    <img src="{{ asset('images/mangkuto.jpg') }}" alt="Ikon Kontak" class="mb-3 rounded" style="width: 140px; height: 90px; object-fit: contain;">                    <h4 class="mb-0 fw-bold">Hubungi Kami</h4>
-                    <span class="badge bg-success mt-1">Buka Setiap Hari</span>
+    @php
+        // 0812xxx diubah jadi 62812xxx supaya bisa dipakai di link WhatsApp
+        $wa = preg_replace('/^0/', '62', preg_replace('/\D/', '', $profile->phone));
+        $linkWa = 'https://wa.me/' . $wa . '?text=' . urlencode('Halo ' . $profile->name . ', saya mau pesan.');
+        $ig = ltrim($profile->instagram ?? '', '@');
+    @endphp
+
+    <div class="py-5">
+        <div class="text-center mb-5">
+            <div class="kicker mb-2">Kunjungi Kami</div>
+            <h2 class="contact-title">Hubungi Kami</h2>
+            <p class="contact-text mb-0">Buka setiap hari. Mampir langsung atau pesan lewat aplikasi favoritmu.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+            <div class="col-lg-7">
+                <div class="contact-card">
+                    <div class="contact-head">
+                        <div class="kicker">Buka Setiap Hari</div>
+                        <h3>{{ $profile->name }}</h3>
+                    </div>
+                    <dl class="contact-list">
+                        <div><dt>Alamat</dt><dd>{{ $profile->address }}</dd></div>
+                        <div><dt>Telepon / WhatsApp</dt><dd><a href="{{ $linkWa }}" target="_blank" rel="noopener">{{ $profile->phone }}</a></dd></div>
+                        <div><dt>Email</dt><dd><a href="mailto:{{ $profile->email }}">{{ $profile->email }}</a></dd></div>
+                        <div><dt>Jam Operasional</dt><dd>{{ $profile->hours }}</dd></div>
+                        @if ($ig)
+                            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/{{ $ig }}" target="_blank" rel="noopener">{{ '@' . $ig }}</a></dd></div>
+                        @endif
+                        @if ($profile->gofood)
+                            <div><dt>GoFood</dt><dd>{{ $profile->gofood }}</dd></div>
+                        @endif
+                        @if ($profile->grabfood)
+                            <div><dt>GrabFood</dt><dd>{{ $profile->grabfood }}</dd></div>
+                        @endif
+                    </dl>
                 </div>
-                <ul class="list-group list-group-flush">
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">Alamat</span>
-                        <span>{{ $profile->address }}</span>
-                    </li>
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">Telepon / WhatsApp</span>
-                        <span>{{ $profile->phone }}</span>
-                    </li>
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">Email</span>
-                        <span>{{ $profile->email }}</span>
-                    </li>
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">Jam Operasional</span>
-                        <span>{{ $profile->hours }}</span>
-                    </li>
-                    @if ($profile->instagram)
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">Instagram</span>
-                        <span>
-                            <a href="https://www.instagram.com/{{ $profile->instagram }}" target="_blank" class="text-decoration-none text-dark">
-                                @{{ $profile->instagram }}
-                            </a>
-                        </span>
-                    </li>
-                    @endif
-                    @if ($profile->gofood)
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">GoFood</span>
-                        <span>{{ $profile->gofood }}</span>
-                    </li>
-                    @endif
-                    @if ($profile->grabfood)
-                    <li class="list-group-item d-flex justify-content-between align-items-center">
-                        <span class="fw-bold text-muted">GrabFood</span>
-                        <span>{{ $profile->grabfood }}</span>
-                    </li>
-                    @endif
-                </ul>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="contact-box mb-4">
+                    <h3>Pesan via WhatsApp</h3>
+                    <p class="contact-text">Tanya menu, pesan nasi box, atau atur acara keluarga dan kantor.</p>
+                    <a href="{{ $linkWa }}" target="_blank" rel="noopener" class="btn-wa">Chat WhatsApp</a>
+                </div>
+                <div class="contact-box">
+                    <h3>Jam Buka</h3>
+                    <p class="contact-text mb-0">{{ $profile->hours }}. Kami siap melayani makan siang, makan malam, dan pesanan bawa pulang.</p>
+                </div>
             </div>
         </div>
     </div>

@@ -30,7 +30,7 @@
 
         <div class="d-flex flex-wrap justify-content-between align-items-end gap-3">
             <div style="font-size: 0.78rem;">
-                <div class="mb-1">&copy; 2026 Resto Nusantara. ADITYA_251011700412. All rights reserved.</div>
+                <div class="mb-1">&copy; 2026 Mangkuto Minang. ADITYA_251011700412. All rights reserved.</div>
                 <div>
                     <span>Jl. Raya Serpong, Tangerang Selatan</span><span class="footer-sep">|</span>
                     <span>Senin - Minggu, 10.00 - 22.00 WIB</span>

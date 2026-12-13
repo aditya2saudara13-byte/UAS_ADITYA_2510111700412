@@ -30,7 +30,7 @@
                 <li class="nav-item">
                     @auth
                         <a href="{{ route('admin.home') }}" class="btn btn-dark rounded-pill px-4">
-                            <i class="bi bi-speedometer2"></i> Dashboard Admin
+                            <i class=></i> Dashboard Admin
                         </a>
                     @else
                         <a href="{{ route('login') }}" class="btn btn-dark rounded-pill px-4">
