@@ -23,7 +23,7 @@ class CompanyProfile extends Model
             . "Memberikan pelayanan yang ramah dan cepat kepada setiap pelanggan.\n"
             . 'Menghadirkan menu yang beragam dengan harga yang terjangkau.',
         'address' => 'Jl. Raya Serpong, Tangerang Selatan',
-        'phone' => '081234567890',
+        'phone' => '089525884615',
         'email' => 'info@restonusantara.test',
         'hours' => 'Senin - Minggu, 10.00 - 22.00 WIB',
         'instagram' => 'restonusantara',
