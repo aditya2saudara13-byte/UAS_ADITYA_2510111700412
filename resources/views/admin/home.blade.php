@@ -7,7 +7,7 @@
         <div class="stat-card" style="--c: #0d6efd;">
             <div class="d-flex justify-content-between align-items-center">
                 <div>
-                    <div class="stat-title">Produk (Buku)</div>
+                    <div class="stat-title">Produk (Menu)</div>
                     <div class="stat-number">{{ $totalMenu }}</div>
                 </div>
                 <i class="bi bi-book-fill stat-icon"></i>
